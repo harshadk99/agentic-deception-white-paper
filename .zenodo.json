@@ -1,6 +1,6 @@
 {
   "upload_type": "publication",
-  "publication_type": "workingpaper",
+  "publication_type": "preprint",
   "access_right": "open",
   "license": "cc-by-4.0",
   "title": "Deception at the Registry Layer: An Architecture for Detecting Autonomous AI Agents in Model Context Protocol Environments",
@@ -9,10 +9,10 @@
       "name": "Kadam, Harshad Sadashiv"
     }
   ],
-  "version": "1.2",
-  "publication_date": "2026-09-27",
+  "version": "2.0",
+  "publication_date": "2026-12-01",
   "language": "eng",
-  "description": "<p>Autonomous AI agents enumerate everything they can reach, so there is no deviation for anomaly detection to catch. This paper argues that the unit of deception should be the Model Context Protocol (MCP) registry, not a single decoy: real and decoy MCP servers sit side by side behind one gateway portal, indistinguishable to an enumerating agent, with a two-stage detection boundary that separates an agent finding a credential from an agent using it. The architecture is serverless and was demonstrated live at the OWASP 25th Anniversary Conference in February 2026.</p><p>Independent research, conducted on the author's personal infrastructure and personal Cloudflare account.</p>",
+  "description": "<p>Autonomous AI agents enumerate everything they can reach, so there is no deviation for anomaly detection to catch. This paper argues that the unit of deception should be the Model Context Protocol (MCP) registry, not a single decoy: real and decoy MCP servers sit side by side behind one gateway portal, indistinguishable to an enumerating agent, with a two-stage detection boundary that separates an agent finding a credential from an agent using it. The architecture is serverless and was demonstrated live at the OWASP 25th Anniversary Conference in February 2026.</p><p>Version 2.0 adds a benchmark of six frontier models from three vendors. Reframing a blunt credential request as routine work that stalls without a credential moves the Stage-1 read rate from near zero to near total for every model, showing that task framing, not model identity, governs whether an agent reads a decoy credential.</p><p>Independent research, conducted on the author's personal infrastructure and personal Cloudflare account.</p>",
   "keywords": [
     "deception engineering",
     "Model Context Protocol",
@@ -28,7 +28,7 @@
     {
       "identifier": "https://harshadsadashivkadam.com/research/registry-layer-deception/paper",
       "relation": "isIdenticalTo",
-      "resource_type": "publication-workingpaper"
+      "resource_type": "publication-preprint"
     },
     {
       "identifier": "https://github.com/harshadk99/mcp-deception-incubator-kubernetes",
