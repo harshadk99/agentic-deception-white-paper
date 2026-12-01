@@ -4,7 +4,7 @@
 
 **An Architecture for Detecting Autonomous AI Agents in Model Context Protocol Environments**
 
-Harshad Sadashiv Kadam · Preprint · Version 2.0 · December 2026 · [CC BY 4.0](LICENSE)
+Harshad Sadashiv Kadam · Working paper · Version 2.0 · December 2026 · [CC BY 4.0](LICENSE)
 
 Autonomous AI agents enumerate everything they can reach, so there is no deviation for anomaly detection
 to catch. This paper argues that the unit of deception should be the MCP registry, not a single decoy:
@@ -32,7 +32,7 @@ Use GitHub's **Cite this repository** button (from [`CITATION.cff`](CITATION.cff
 @techreport{kadam2026registry,
   author      = {Kadam, Harshad Sadashiv},
   title       = {Deception at the Registry Layer: An Architecture for Detecting Autonomous AI Agents in Model Context Protocol Environments},
-  type        = {Preprint},
+  type        = {Working paper},
   number      = {v2.0},
   year        = {2026},
   month       = dec,

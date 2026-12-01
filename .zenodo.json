@@ -1,6 +1,6 @@
 {
   "upload_type": "publication",
-  "publication_type": "preprint",
+  "publication_type": "workingpaper",
   "access_right": "open",
   "license": "cc-by-4.0",
   "title": "Deception at the Registry Layer: An Architecture for Detecting Autonomous AI Agents in Model Context Protocol Environments",
@@ -28,7 +28,7 @@
     {
       "identifier": "https://harshadsadashivkadam.com/research/registry-layer-deception/paper",
       "relation": "isIdenticalTo",
-      "resource_type": "publication-preprint"
+      "resource_type": "publication-workingpaper"
     },
     {
       "identifier": "https://github.com/harshadk99/mcp-deception-incubator-kubernetes",
